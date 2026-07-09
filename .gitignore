@@ -4,3 +4,10 @@
 *.sln.docstates
 Debug/
 Release/
+.vs/
+
+bin/
+
+obj/
+
+
